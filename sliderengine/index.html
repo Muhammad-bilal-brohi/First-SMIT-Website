@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //bilt in function 
+        //promt()
+        //number()
+        //parseInt()
+        //
+        
+        // block of code
+        //user define
+        function printloop(abc){
+            console.log(abc);
+            for(let i=0; i<5; i++){
+                console.log(i);
+            }
+        }
+        printloop("please do something.");
+    
+        //function mansoor(games,eat){
+            //const localVariable= 'this is localVariable';
+           // console.log(`${games} khaleen.$(eat)khaen`);
+            //if(true){
+              //  const localVal="variable inside if body";
+                //console.log( localVariable);
+            //}
+        //}
+        //mansoor('volley ball','mattan');
+       // mansoor('football','fish');
+       // mansoor('badmentan','roll');
+       // printloop();
+       // printloop();
+       function differentParameters(param1,param2,param3,param4){
+        console.log(param1);
+        console.log(param2);
+        console.log(param3);
+        param4();
+       }
+       function callBackfunction(){
+        console.log('This log is from callBack function');
+       }
+       differentParameters(12,{name:'xyz',age:18},[44,3,22,5,66],
+        callBackfunction
+       );
+    </script>
+</body>
+</html>
